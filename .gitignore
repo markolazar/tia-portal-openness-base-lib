@@ -1,0 +1,92 @@
+# =========================
+# Build results
+# =========================
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# =========================
+# Visual Studio files
+# =========================
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# =========================
+# Rider / VS Code
+# =========================
+.idea/
+.vscode/
+
+# =========================
+# NuGet
+# =========================
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+.nuget/packages/
+project.assets.json
+
+# =========================
+# Logs & temp files
+# =========================
+*.log
+*.tmp
+*.temp
+*.cache
+*.pidb
+*.pdb
+
+# =========================
+# Test results
+# =========================
+TestResults/
+*.trx
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================
+# Coverage
+# =========================
+coverage/
+coverage.xml
+coverage.json
+
+# =========================
+# Publish output
+# =========================
+publish/
+wwwroot/
+
+# =========================
+# ReSharper / analyzers
+# =========================
+_ReSharper*/
+*.DotSettings.user
+*.sln.iml
+
+# =========================
+# Azure / cloud
+# =========================
+.azure/
+local.settings.json
+
+# =========================
+# User secrets
+# =========================
+secrets.json
